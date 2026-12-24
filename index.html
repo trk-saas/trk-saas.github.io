@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title data-t="title">trk-saas: apps for everyday work</title>
+    <meta
+      name="description"
+      content="Taxov, Vizitka, Koshelyok and Ball Sort. Simple apps in English, Turkish and Russian."
+    />
+    <meta name="color-scheme" content="dark light" />
+    <meta property="og:title" content="trk-saas" />
+    <meta property="og:description" content="Simple apps for everyday work" />
+    <meta property="og:image" content="https://trk-saas.github.io/assets/cover.jpg" />
+    <link rel="icon" href="/assets/favicon.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/texts.js" defer></script>
+    <script src="/language.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/">trk-saas</a>
+      <nav aria-label="Language">
+        <button type="button" lang="tr" aria-label="Türkçe">TR</button>
+        <button type="button" lang="en" aria-label="English">EN</button>
+        <button type="button" lang="ru" aria-label="Русский">RU</button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <h1 data-t="hero">Apps for everyday work</h1>
+          <p class="lead" data-t="hero-lead">
+            Count a fare, keep a business card, write down an expense. Each app does one job and does it
+            simply.
+          </p>
+          <a class="button" href="#apps" data-t="hero-button">See the apps</a>
+        </div>
+        <div class="scene">
+          <img src="/assets/cards.webp" width="577" height="551" alt="" />
+          <img src="/assets/taxi.webp" width="720" height="555" alt="" />
+        </div>
+      </section>
+      <div id="apps">
+        <section class="app">
+          <div class="about">
+            <h2 data-t="taxov">Taxov</h2>
+            <p class="lead" data-t="taxov-lead">A taxi meter and earnings book for drivers.</p>
+            <ul>
+              <li data-t="taxov-1">The fare runs live on GPS distance</li>
+              <li data-t="taxov-2">You set the price per km and the minimum fare</li>
+              <li data-t="taxov-3">Earnings by day and week, in 155 currencies</li>
+              <li data-t="taxov-4">Every route on the map, with video export</li>
+            </ul>
+            <p class="status" data-t="soon-ios">iPhone, coming soon to the App Store</p>
+            <a class="link" href="/privacy/#taxov" data-t="privacy">Privacy policy</a>
+            <p class="note" data-t="taxov-note">
+              Taxov is not a certified taximeter and does not replace one where the law requires it.
+            </p>
+          </div>
+          <div class="show">
+            <img
+              class="phone"
+              src="/assets/taxov.webp"
+              width="640"
+              height="1391"
+              loading="lazy"
+              alt="Taxov"
+              data-alt="taxov"
+            />
+            <img class="object" src="/assets/meter.webp" width="288" height="288" loading="lazy" alt="" />
+          </div>
+        </section>
+        <section class="app flip">
+          <div class="about">
+            <h2 data-t="vizitka">Vizitka</h2>
+            <p class="lead" data-t="vizitka-lead">Reads business cards and remembers who you met.</p>
+            <ul>
+              <li data-t="vizitka-1">Scan a card, the details fall into their fields</li>
+              <li data-t="vizitka-2">Follow-ups go to Apple Reminders</li>
+              <li data-t="vizitka-3">Record a meeting and read who said what</li>
+              <li data-t="vizitka-4">Cards and recordings stay on your phone</li>
+            </ul>
+            <p class="status" data-t="soon-ios">iPhone, coming soon to the App Store</p>
+            <a class="link" href="/privacy/#vizitka" data-t="privacy">Privacy policy</a>
+            <p class="note" data-t="vizitka-note">Written meeting notes need iOS 26 or later.</p>
+          </div>
+          <div class="show">
+            <img
+              class="phone"
+              src="/assets/vizitka.webp"
+              width="640"
+              height="1391"
+              loading="lazy"
+              alt="Vizitka"
+              data-alt="vizitka"
+            />
+            <img class="object" src="/assets/scan.webp" width="571" height="530" loading="lazy" alt="" />
+          </div>
+        </section>
+        <div class="pair">
+          <section class="tile">
+            <img src="/assets/wallet.webp" width="480" height="480" loading="lazy" alt="" />
+            <h2 data-t="koshelyok">Koshelyok</h2>
+            <p data-t="koshelyok-lead">
+              A cash book inside Telegram. Send “coffee 90”, confirm, and it is saved. It also keeps debts and
+              the monthly summary.
+            </p>
+            <p class="status" data-t="soon">In development</p>
+          </section>
+          <section class="tile">
+            <img src="/assets/tubes.webp" width="480" height="480" loading="lazy" alt="" />
+            <h2 data-t="ball">Ball Sort</h2>
+            <p data-t="ball-lead">
+              A calm puzzle: gather balls of one color in one tube. The balls are numbered too, and it works
+              offline.
+            </p>
+            <p class="status" data-t="soon">In development</p>
+          </section>
+        </div>
+      </div>
+      <section class="safe">
+        <img src="/assets/lock.webp" width="366" height="549" loading="lazy" alt="" />
+        <div>
+          <h2 data-t="safe">Your data stays with you</h2>
+          <p class="lead" data-t="safe-lead">
+            Taxov and Vizitka have no account, no ads and no tracking. We have no server for them, so we
+            cannot see your records.
+          </p>
+          <a class="link" href="/privacy/" data-t="safe-link">Read the privacy policies</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>© 2026 trk-saas</span>
+      <a href="/privacy/" data-t="footer-privacy">Privacy</a>
+      <a href="https://github.com/trk-saas/trk-saas.github.io/issues" data-t="footer-support">Support</a>
+    </footer>
+  </body>
+</html>
