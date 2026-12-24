@@ -23,6 +23,7 @@ const texts = {
     soon: "Hazırlanıyor",
     privacy: "Gizlilik politikası",
     koshelyok: "Koshelyok",
+    "koshelyok-link": "Telegram’da aç",
     "koshelyok-lead":
       "Telegram içinde nakit defteri. “Kahve 90” yaz, onayla, kaydedilsin. Borçları ve aylık özeti de tutar.",
     ball: "Ball Sort",
@@ -117,6 +118,7 @@ const texts = {
     soon: "В разработке",
     privacy: "Политика конфиденциальности",
     koshelyok: "Кошелёк",
+    "koshelyok-link": "Открыть в Telegram",
     "koshelyok-lead":
       "Учёт наличных прямо в Telegram. Напишите «кофе 90», подтвердите, и запись готова. Долги и итоги месяца тоже здесь.",
     ball: "Ball Sort",

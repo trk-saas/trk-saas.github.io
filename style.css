@@ -472,3 +472,7 @@ h3 {
     transition: none;
   }
 }
+.tile .link {
+  align-self: flex-start;
+  padding-bottom: 0;
+}
